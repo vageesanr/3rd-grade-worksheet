@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Adventure! 🌟</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌈 Learning Adventure! 🌟</h1>
+            <p class="subtitle">Fun worksheets for awesome learners!</p>
+            <a href="/analytics" class="analytics-link" style="display: inline-block; margin-top: 10px; padding: 10px 20px; background: #667eea; color: white; text-decoration: none; border-radius: 8px; font-size: 1.1em;">📊 View Progress</a>
+        </header>
+
+        <div class="subject-selector">
+            <button class="subject-btn active" data-subject="math">
+                🔢 Math Fun
+            </button>
+            <button class="subject-btn" data-subject="reading">
+                📚 Reading Time
+            </button>
+            <button class="subject-btn" data-subject="games">
+                🎮 Fun Games
+            </button>
+        </div>
+
+        <div id="math-section" class="section active">
+            <div class="topic-grid">
+                <div class="topic-card" data-topic="multiplication">
+                    <div class="topic-icon">✖️</div>
+                    <h3>Multiplication</h3>
+                    <p>Master your times tables!</p>
+                </div>
+                <div class="topic-card" data-topic="division">
+                    <div class="topic-icon">➗</div>
+                    <h3>Division</h3>
+                    <p>Split it up!</p>
+                </div>
+                <div class="topic-card" data-topic="fractions">
+                    <div class="topic-icon">🍕</div>
+                    <h3>Fractions</h3>
+                    <p>Parts of a whole!</p>
+                </div>
+                <div class="topic-card" data-topic="word-problems">
+                    <div class="topic-icon">💭</div>
+                    <h3>Word Problems</h3>
+                    <p>Real-world math!</p>
+                </div>
+                <div class="topic-card" data-topic="geometry">
+                    <div class="topic-icon">📐</div>
+                    <h3>Geometry</h3>
+                    <p>Shapes and angles!</p>
+                </div>
+                <div class="topic-card" data-topic="decimals">
+                    <div class="topic-icon">🔢</div>
+                    <h3>Decimals</h3>
+                    <p>Point it out!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="reading-section" class="section">
+            <div class="topic-grid">
+                <div class="topic-card" data-topic="comprehension">
+                    <div class="topic-icon">📖</div>
+                    <h3>Reading Comprehension</h3>
+                    <p>Understand the story!</p>
+                </div>
+                <div class="topic-card" data-topic="vocabulary">
+                    <div class="topic-icon">📝</div>
+                    <h3>Vocabulary</h3>
+                    <p>Learn new words!</p>
+                </div>
+                <div class="topic-card" data-topic="grammar">
+                    <div class="topic-icon">✏️</div>
+                    <h3>Grammar</h3>
+                    <p>Build sentences!</p>
+                </div>
+                <div class="topic-card" data-topic="writing">
+                    <div class="topic-icon">📄</div>
+                    <h3>Creative Writing</h3>
+                    <p>Tell your story!</p>
+                </div>
+                <div class="topic-card" data-topic="poetry">
+                    <div class="topic-icon">🎭</div>
+                    <h3>Poetry</h3>
+                    <p>Rhyme time!</p>
+                </div>
+                <div class="topic-card" data-topic="spelling">
+                    <div class="topic-icon">🔤</div>
+                    <h3>Spelling</h3>
+                    <p>Spell it right!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="games-section" class="section">
+            <div class="topic-grid">
+                <div class="topic-card" data-topic="math-race">
+                    <div class="topic-icon">🏁</div>
+                    <h3>Math Race</h3>
+                    <p>Beat the clock!</p>
+                </div>
+                <div class="topic-card" data-topic="word-scramble">
+                    <div class="topic-icon">🔀</div>
+                    <h3>Word Scramble</h3>
+                    <p>Unscramble words!</p>
+                </div>
+                <div class="topic-card" data-topic="memory-match">
+                    <div class="topic-icon">🧠</div>
+                    <h3>Memory Match</h3>
+                    <p>Match the pairs!</p>
+                </div>
+                <div class="topic-card" data-topic="number-guess">
+                    <div class="topic-icon">🎯</div>
+                    <h3>Number Guess</h3>
+                    <p>Find the number!</p>
+                </div>
+                <div class="topic-card" data-topic="spelling-bee">
+                    <div class="topic-icon">🐝</div>
+                    <h3>Spelling Bee</h3>
+                    <p>Spell to win!</p>
+                </div>
+                <div class="topic-card" data-topic="pattern-puzzle">
+                    <div class="topic-icon">🧩</div>
+                    <h3>Pattern Puzzle</h3>
+                    <p>Complete patterns!</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="difficulty-view" class="difficulty-view hidden">
+            <div class="worksheet-header">
+                <button id="difficulty-back-btn" class="btn-secondary">← Back</button>
+                <h2 id="difficulty-title"></h2>
+            </div>
+            <div class="difficulty-content">
+                <h3 style="text-align: center; color: #667eea; margin-bottom: 30px;">Choose Your Level:</h3>
+                <div class="topic-grid" id="difficulty-options"></div>
+            </div>
+        </div>
+
+        <div id="worksheet-view" class="worksheet-view hidden">
+            <div class="worksheet-header">
+                <button id="back-btn" class="btn-secondary">← Back</button>
+                <h2 id="worksheet-title"></h2>
+                <button id="print-btn" class="btn-primary">🖨️ Print</button>
+            </div>
+            <div id="worksheet-content" class="worksheet-content"></div>
+            <div class="worksheet-footer no-print">
+                <button id="check-answers" class="btn-primary">Check Answers</button>
+                <button id="new-worksheet" class="btn-secondary">New Worksheet</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="games.js"></script>
+</body>
+</html>
